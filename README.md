@@ -1,4 +1,4 @@
-# PHQ-9 Public Analysis
+# Mental health assessments through the integration of self-report and objective measures
 
 This repository contains a privacy-safe analysis script derived from the manuscript:
 
